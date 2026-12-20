@@ -33,8 +33,8 @@
 - [14 · Security](14-Security)
 - [15 · Development](15-Development)
 
-### Links
+### Ссылки
 
-- [Repository](https://github.com/paulmann/PHP-Shield)
-- [Releases](https://github.com/paulmann/PHP-Shield/releases)
+- [Репозиторий](https://github.com/paulmann/PHP-Shield)
+- [Релизы](https://github.com/paulmann/PHP-Shield/releases)
 - [Issues](https://github.com/paulmann/PHP-Shield/issues)
