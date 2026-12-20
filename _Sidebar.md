@@ -11,6 +11,7 @@
 ### Core
 
 - [03 · Detection Rules](03-Detection-Rules)
+- [16 · Additional Protections](16-Additional-Protections)
 - [04 · IP Reputation](04-IP-Reputation)
 - [05 · Modes and Blocks](05-Modes-and-Blocks)
 
