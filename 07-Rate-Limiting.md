@@ -1,4 +1,5 @@
 # Rate limiting
+**English** · [Русский](07-Rate-Limiting.ru) · [Deutsch](07-Rate-Limiting.de) · [Español](07-Rate-Limiting.es) · [中文](07-Rate-Limiting.zh) · [हिन्दी](07-Rate-Limiting.hi)
 
 A rate limit answers a different question than detection: not "is this payload hostile?" but "is this
 address behaving like a machine?". Both limiters implement `RateLimiting\RateLimiterInterface`, so an

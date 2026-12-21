@@ -1,4 +1,5 @@
 # Getting started
+**English** · [Русский](01-Getting-Started.ru) · [Deutsch](01-Getting-Started.de) · [Español](01-Getting-Started.es) · [中文](01-Getting-Started.zh) · [हिन्दी](01-Getting-Started.hi)
 
 ## Requirements
 

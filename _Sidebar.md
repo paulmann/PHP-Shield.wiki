@@ -2,40 +2,128 @@
 
 **[Home](Home)**
 
-### Start
+### English
 
 - [Home](Home)
-- [01 · Getting Started](01-Getting-Started)
-- [02 · Configuration](02-Configuration)
-
-### Core
-
-- [03 · Detection Rules](03-Detection-Rules)
-- [16 · Additional Protections](16-Additional-Protections)
-- [04 · IP Reputation](04-IP-Reputation)
-- [05 · Modes and Blocks](05-Modes-and-Blocks)
-
-### Operations
-
-- [06 · State and Storage](06-State-and-Storage)
-- [07 · Rate Limiting](07-Rate-Limiting)
-- [08 · Admin Dashboard](08-Admin-Dashboard)
-- [09 · Reverse Proxies](09-Reverse-Proxies)
-
-### Deploy and support
-
-- [10 · Production Checklist](10-Production-Checklist)
+- [01 · Getting started](01-Getting-Started)
+- [02 · Configuration reference](02-Configuration)
+- [03 · Detection rules](03-Detection-Rules)
+- [04 · IP reputation: AbuseIPDB.com and AbuseIPDB.ru](04-IP-Reputation)
+- [05 · Modes and block lifetimes](05-Modes-and-Blocks)
+- [06 · State and storage](06-State-and-Storage)
+- [07 · Rate limiting](07-Rate-Limiting)
+- [08 · Admin dashboard](08-Admin-Dashboard)
+- [09 · Reverse proxies and client IP](09-Reverse-Proxies)
+- [10 · Production checklist](10-Production-Checklist)
 - [11 · Troubleshooting](11-Troubleshooting)
 - [12 · Upgrading](12-Upgrading)
-
-### Background
-
 - [13 · Architecture](13-Architecture)
 - [14 · Security](14-Security)
 - [15 · Development](15-Development)
+- [16 · Additional protections](16-Additional-Protections)
 
-### Ссылки
+### Русский
 
-- [Репозиторий](https://github.com/paulmann/PHP-Shield)
-- [Релизы](https://github.com/paulmann/PHP-Shield/releases)
+- [Главная](Home.ru)
+- [01 · Начало работы](01-Getting-Started.ru)
+- [02 · Справочник по конфигурации](02-Configuration.ru)
+- [03 · Правила обнаружения](03-Detection-Rules.ru)
+- [04 · Репутация IP: AbuseIPDB.com и AbuseIPDB.ru](04-IP-Reputation.ru)
+- [05 · Режимы и сроки блокировки](05-Modes-and-Blocks.ru)
+- [06 · Состояние и хранилище](06-State-and-Storage.ru)
+- [07 · Ограничение частоты запросов](07-Rate-Limiting.ru)
+- [08 · Панель администратора](08-Admin-Dashboard.ru)
+- [09 · Обратные прокси и IP клиента](09-Reverse-Proxies.ru)
+- [10 · Чек-лист для продакшена](10-Production-Checklist.ru)
+- [11 · Устранение неполадок](11-Troubleshooting.ru)
+- [12 · Обновление](12-Upgrading.ru)
+- [13 · Архитектура](13-Architecture.ru)
+- [14 · Безопасность](14-Security.ru)
+- [15 · Разработка](15-Development.ru)
+- [16 · Дополнительные защиты](16-Additional-Protections.ru)
+
+### Deutsch
+
+- [Startseite](Home.de)
+- [01 · Erste Schritte](01-Getting-Started.de)
+- [02 · Konfigurationsreferenz](02-Configuration.de)
+- [03 · Erkennungsregeln](03-Detection-Rules.de)
+- [04 · IP-Reputation: AbuseIPDB.com und AbuseIPDB.ru](04-IP-Reputation.de)
+- [05 · Modi und Sperrdauern](05-Modes-and-Blocks.de)
+- [06 · Zustand und Speicher](06-State-and-Storage.de)
+- [07 · Ratenbegrenzung](07-Rate-Limiting.de)
+- [08 · Admin-Dashboard](08-Admin-Dashboard.de)
+- [09 · Reverse-Proxys und Client-IP](09-Reverse-Proxies.de)
+- [10 · Checkliste für den Produktivbetrieb](10-Production-Checklist.de)
+- [11 · Fehlerbehebung](11-Troubleshooting.de)
+- [12 · Upgrade](12-Upgrading.de)
+- [13 · Architektur](13-Architecture.de)
+- [14 · Sicherheit](14-Security.de)
+- [15 · Entwicklung](15-Development.de)
+- [16 · Zusätzliche Schutzmaßnahmen](16-Additional-Protections.de)
+
+### Español
+
+- [Inicio](Home.es)
+- [01 · Primeros pasos](01-Getting-Started.es)
+- [02 · Referencia de configuración](02-Configuration.es)
+- [03 · Reglas de detección](03-Detection-Rules.es)
+- [04 · Reputación de IP: AbuseIPDB.com y AbuseIPDB.ru](04-IP-Reputation.es)
+- [05 · Modos y duración de los bloqueos](05-Modes-and-Blocks.es)
+- [06 · Estado y almacenamiento](06-State-and-Storage.es)
+- [07 · Limitación de tasa](07-Rate-Limiting.es)
+- [08 · Panel de administración](08-Admin-Dashboard.es)
+- [09 · Proxies inversos e IP del cliente](09-Reverse-Proxies.es)
+- [10 · Lista de verificación para producción](10-Production-Checklist.es)
+- [11 · Solución de problemas](11-Troubleshooting.es)
+- [12 · Actualización](12-Upgrading.es)
+- [13 · Arquitectura](13-Architecture.es)
+- [14 · Seguridad](14-Security.es)
+- [15 · Desarrollo](15-Development.es)
+- [16 · Protecciones adicionales](16-Additional-Protections.es)
+
+### 中文
+
+- [首页](Home.zh)
+- [01 · 快速开始](01-Getting-Started.zh)
+- [02 · 配置参考](02-Configuration.zh)
+- [03 · 检测规则](03-Detection-Rules.zh)
+- [04 · IP 信誉：AbuseIPDB.com 与 AbuseIPDB.ru](04-IP-Reputation.zh)
+- [05 · 运行模式与封禁时长](05-Modes-and-Blocks.zh)
+- [06 · 状态与存储](06-State-and-Storage.zh)
+- [07 · 速率限制](07-Rate-Limiting.zh)
+- [08 · 管理后台](08-Admin-Dashboard.zh)
+- [09 · 反向代理与客户端 IP](09-Reverse-Proxies.zh)
+- [10 · 上线检查清单](10-Production-Checklist.zh)
+- [11 · 故障排查](11-Troubleshooting.zh)
+- [12 · 升级指南](12-Upgrading.zh)
+- [13 · 架构](13-Architecture.zh)
+- [14 · 安全](14-Security.zh)
+- [15 · 开发](15-Development.zh)
+- [16 · 其他保护层](16-Additional-Protections.zh)
+
+### हिन्दी
+
+- [मुख्य पृष्ठ](Home.hi)
+- [01 · शुरुआत करें](01-Getting-Started.hi)
+- [02 · कॉन्फ़िगरेशन संदर्भ](02-Configuration.hi)
+- [03 · डिटेक्शन नियम](03-Detection-Rules.hi)
+- [04 · IP प्रतिष्ठा: AbuseIPDB.com और AbuseIPDB.ru](04-IP-Reputation.hi)
+- [05 · मोड और ब्लॉक अवधि](05-Modes-and-Blocks.hi)
+- [06 · स्टेट और स्टोरेज](06-State-and-Storage.hi)
+- [07 · रेट लिमिटिंग](07-Rate-Limiting.hi)
+- [08 · एडमिन डैशबोर्ड](08-Admin-Dashboard.hi)
+- [09 · रिवर्स प्रॉक्सी और क्लाइंट IP](09-Reverse-Proxies.hi)
+- [10 · प्रोडक्शन चेकलिस्ट](10-Production-Checklist.hi)
+- [11 · समस्या-निवारण](11-Troubleshooting.hi)
+- [12 · अपग्रेड](12-Upgrading.hi)
+- [13 · आर्किटेक्चर](13-Architecture.hi)
+- [14 · सुरक्षा](14-Security.hi)
+- [15 · विकास](15-Development.hi)
+- [16 · अतिरिक्त सुरक्षा](16-Additional-Protections.hi)
+
+### Links
+
+- [Repository](https://github.com/paulmann/PHP-Shield)
+- [Releases](https://github.com/paulmann/PHP-Shield/releases)
 - [Issues](https://github.com/paulmann/PHP-Shield/issues)

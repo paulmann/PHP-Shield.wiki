@@ -1,4 +1,5 @@
 # Additional protections
+**English** · [Русский](16-Additional-Protections.ru) · [Deutsch](16-Additional-Protections.de) · [Español](16-Additional-Protections.es) · [中文](16-Additional-Protections.zh) · [हिन्दी](16-Additional-Protections.hi)
 
 PHP 8.5.14+ is required. These layers complement the request firewall and are disabled by default unless noted.
 

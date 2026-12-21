@@ -1,4 +1,5 @@
 # Modes and block lifetimes
+**English** · [Русский](05-Modes-and-Blocks.ru) · [Deutsch](05-Modes-and-Blocks.de) · [Español](05-Modes-and-Blocks.es) · [中文](05-Modes-and-Blocks.zh) · [हिन्दी](05-Modes-and-Blocks.hi)
 
 ## The three modes
 

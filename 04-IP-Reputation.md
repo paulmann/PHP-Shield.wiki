@@ -1,4 +1,5 @@
 # IP reputation: AbuseIPDB.com and AbuseIPDB.ru
+**English** · [Русский](04-IP-Reputation.ru) · [Deutsch](04-IP-Reputation.de) · [Español](04-IP-Reputation.es) · [中文](04-IP-Reputation.zh) · [हिन्दी](04-IP-Reputation.hi)
 
 Both services speak the same API v2 contract — `/check`, the `Key:` header, the same envelopes — so
 the library ships one client, `ThreatIntel\AbuseIpDbProvider`, parameterised by base URL, and

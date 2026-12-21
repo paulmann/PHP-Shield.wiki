@@ -1,4 +1,5 @@
 # Development
+**English** · [Русский](15-Development.ru) · [Deutsch](15-Development.de) · [Español](15-Development.es) · [中文](15-Development.zh) · [हिन्दी](15-Development.hi)
 
 ## Local setup
 
